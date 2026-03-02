@@ -4,4 +4,8 @@ public static class Hello
     {
         System.Console.WriteLine("Hello from Dev1!");
     }
+public static void SayHello2()
+    {
+        System.Console.WriteLine("Hello from Dev2!");
+    }
 }
